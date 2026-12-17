@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="padding_regular">16dp</dimen>
+    <dimen name="text_heading">20sp</dimen>
+    <dimen name="padding_wide">24dp</dimen>
+
+</resources>
